@@ -7,7 +7,6 @@
 ## Personal
 - Considering leaving [GH](https://consumerrights.wiki/w/GitHub), [for many reasons](https://giveupgithub.org).
 - Studying at UCATEBA
-- Doing an internship on a computer-vision project
 - Part of [<img src='https://avatars.githubusercontent.com/u/173197237?s=200&v=4' width=16em height=16em> CIC](https://github.com/Cincinnatus-Institute-of-Craftsmanship) "Proyecto Transformación Digital".
 
 ## Repos
