@@ -62,7 +62,8 @@ And [Bash is almost as insane as PHP](https://mywiki.wooledge.org/BashProgrammin
 BTW, [I **really** hate when JS is abused](https://github.com/Rudxain/blog/blob/main/post/js-abuse.md).
 
 ## Editor
-❤️ Fav & ⭐ fluent: [<img src=https://raw.githubusercontent.com/helix-editor/helix/master/logo.svg width=32em height=32em> `hx`](https://docs.helix-editor.com/master/)
+- ❤️ Fav & ⭐ fluent: [<img src=https://raw.githubusercontent.com/helix-editor/helix/master/logo.svg width=32em height=32em> `hx`](https://docs.helix-editor.com/master/)
+- [GNU Nano](https://www.nano-editor.org/)
 
 ## OS
 - Using
@@ -94,5 +95,3 @@ BTW, [I **really** hate when JS is abused](https://github.com/Rudxain/blog/blob/
 	1. [uBO](https://github.com/gorhill/uBlock/wiki)
 	1. [`coreutils`](https://www.gnu.org/software/coreutils/manual/), [`busybox`](https://www.busybox.net/downloads/BusyBox.html), [`toybox`](https://www.landley.net/toybox/help.html)
 	1. [<img src=https://git-scm.com/images/logos/downloads/Git-Icon-1788C.svg width=16em height=16em> Git](https://git-scm.com/docs)
-	1. [<img src=https://raw.githubusercontent.com/KristalTeam/Kristal/bbda70bc1469f8cd6e1d8a5b79350024865cb3e7/icon.png width=16em height=16em> Kristal](https://kristal.cc/wiki/)
-	1. [JSX](https://facebook.github.io/jsx) & [React](https://react.dev/reference/react)
